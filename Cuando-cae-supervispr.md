@@ -1,6 +1,6 @@
 PASO A PASO CUANDO SE CAE SUPERVISOR
 
-Primero hacer un respaldo de supervisord.conf
+Primero hacer un respaldo del archivo supervisord.conf
 
     cd /etc/supervisor/
     sudo apt-get remove supervisor
